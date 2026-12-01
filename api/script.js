@@ -45,6 +45,9 @@ const exercisesData = [
 {title:"Atelier 4: Les curseurs (MySQL)", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Using cursors in MySQL.", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_4_Les_Curseurs_MySQL.pdf"},
 {title:"Atelier 5: MySQL", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"MySQL data management practice.", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_5_MySQL.pdf"},
 {title:"Atelier 6: Les triggers (MySQL)", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Creating and using MySQL triggers.", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_6_Les_Triggers_MySQL.pdf"},
+{title:"Atelier 1 Partie 2: MongoDB", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Appliquer des recherches avec find, des filtres et des projections dans MongoDB", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier1_MongoDB_Gestion_données.pdf"},
+{title:"Atelier 2 Partie 2: MongoDB", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Appliquer les opérations de mise Ã  jour, de suppression et d’upsert avec MongoDB", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier2_MongoDB_Gestion_données.pdf"},
+
 
 ];
 
