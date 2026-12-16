@@ -28,7 +28,7 @@ const projectsData = [
 ];
 
 const exercisesData = [
-{ title: "All types of diagrams, Control", module: "M201", moduleName: "Préparer un projet Web", category: "m201", description: "UML diagrams for a real estate sales process.", codeUrl: "https://github.com/your-username/exercises/uml/ecommerce-class-diagram", downloadUrl: "/docs/les-diagrames.pdf" },
+{title: "All types of diagrams, Control", module: "M201", moduleName: "Préparer un projet Web", category: "m201", description: "UML diagrams for a real estate sales process.", codeUrl: "https://github.com/your-username/exercises/uml/ecommerce-class-diagram", downloadUrl: "/docs/les-diagrames.pdf" },
 {title:"Figma Partie 1", module:"M201", moduleName:"Préparer un projet Web", category:"m201", description:"Three exercises covering Figma basics.", codeUrl:"https://github.com/your-username/exercises/figma/expense-tracker", downloadUrl:"/docs/figma-partie-1.pdf"},
 {title:"Figma Partie 2", module:"M201", moduleName:"Préparer un projet Web", category:"m201", description:"An exercise on advanced Figma tools.", codeUrl:"https://github.com/your-username/exercises/figma/expense-tracker", downloadUrl:"/docs/figma-partie-2.png"},
 {title:"Figma Ficilo application mobile", module:"M201", moduleName:"Préparer un projet Web", category:"m201", description:"Mobile app design practice in Figma.", codeUrl:"https://github.com/your-username/exercises/figma/expense-tracker", downloadUrl:"/docs/figma-facilo-app-mobile.pdf"},
@@ -51,8 +51,6 @@ const exercisesData = [
 {title:"Atelier 4 Partie 2: MongoDB", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Requêtes avancées et agrégations dans un système de vente avec MongoDB", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_4_MySQL_PART_II.pdf"},
 {title:"Atelier 5 Partie 2: MongoDB", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Index textuel, vues, gestion des utilisateurs et import / export avec MongoDB", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_5_MySQL_PART_II.pdf"},
 {title:"Atelier 6 Partie 2: MongoDB", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Application graphique Python avec MongoDB Atlas : back-office des stagiaires du centre de formation", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_6_MySQL_PART_II.pdf"},
-{title:"Atelier 7 Partie 2: EFF NoSQL (MongoDB)", module:"M203", moduleName:"Gestion des Données", category:"m203", description:"Épreuve de fin de formation sur la gestion des données avec MongoDB", codeUrl:"https://atelier6stagiaires.vercel.app/", downloadUrl:"/docs/Atelier_7_MySQL_PART_II.pdf"},
-
 
 ];
 
